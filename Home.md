@@ -4,12 +4,11 @@ This wiki explains all dependencies, scripts under [package.json](package.json),
 
 ## Content
 
-0. [Project Bootstrap](#project-bootstrap)
-1. [Scripts](#scripts)
-2. [DevDependencies](#dev-dependencies)
-3. [Dependencies](#dependencies)
-4. [Redux Flux](#redux)
-
+0. [Project Bootstrap](https://github.com/diegojacomel/my-sweet-boilerplate/wiki/Project-Bootstrapping)
+1. [Scripts](https://github.com/diegojacomel/my-sweet-boilerplate/wiki/Scripts)
+2. [Development Dependencies](https://github.com/diegojacomel/my-sweet-boilerplate/wiki/Development-Dependencies-(Dev-Dependencies))
+3. [Dependencies](https://github.com/diegojacomel/my-sweet-boilerplate/wiki/Dependencies)
+4. [Fluxo do Redux](https://github.com/diegojacomel/my-sweet-boilerplate/wiki/Fluxo-do-Redux)
   
 Any questions, sugestions or anything else, please let us know!
 
