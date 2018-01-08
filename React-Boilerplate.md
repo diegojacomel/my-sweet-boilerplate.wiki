@@ -1,21 +1,5 @@
-# React Boilerplate
+This wiki explains all dependencies and scripts under [package.json](package.json), project bootstraping and a basic redux flux tutorial.
 
-This file explains all dependencies and scripts under [package.json](package.json), project bootstraping and a basic redux flux tutorial.
-
-## Content
-
-0. [Project Bootstrap](#project-bootstrap)
-1. [Scripts](#scripts)
-2. [DevDependencies](#dev-dependencies)
-3. [Dependencies](#dependencies)
-4. [Redux Flux](#redux)
-
-
-### General Info
-
- * [Webpack](https://webpack.js.org/concepts/)
-  
-    *Webpack is a module bundler. Its main purpose is to bundle JavaScript files for usage in a browser, yet it is also capable of           transforming, bundling, or packaging just about any resource or asset.*
 
 ## Project Bootstrap
   
