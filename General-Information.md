@@ -1,15 +1,15 @@
 ### General Info
 
-Meet the react js webstack!
+Meet the React Js webstack!
 
 
 [Webpack](https://webpack.js.org/concepts/)
   
-    Webpack is a module bundler. Its main purpose is to bundle JavaScript files for usage in a browser, yet it is also capable of transforming, bundling, or packaging just about any resource or asset.
+  Webpack is a module bundler. Its main purpose is to bundle JavaScript files for usage in a browser, yet it is also capable of transforming, bundling, or packaging just about any resource or asset.
 
 [React Js](https://reactjs.org/)
    
-   A JavaScript library for building user interfaces
+ A JavaScript library for building user interfaces
    
 [Redux](https://redux.js.org/docs/introduction/Motivation.html)
 
