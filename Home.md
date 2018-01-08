@@ -1,4 +1,4 @@
-Welcome to the my-sweet-boilerplate wiki!
+**Welcome to the my-sweet-boilerplate wiki!**
 
 ![Optum Logo](https://cdn-aem.optum.com/content/dam/optum3/events/skins/logos/optum_2x.png)
 
