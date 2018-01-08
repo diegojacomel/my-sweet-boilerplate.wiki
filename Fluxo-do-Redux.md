@@ -1,8 +1,8 @@
 Este tutorial visa explicar como ocorre o fluxo do Redux, neste boilerplate.
 
- 1. Identificar a necessidade de um método, em um [componente](src/components/ListUsers/ListUsers.js), ex: buscar algum dado, adicionar usuário
+ 1. Identificar a necessidade de um método, em um [componente](https://github.com/diegojacomel/my-sweet-boilerplate/blob/master/src/components/ListUsers/ListUsers.js), ex: buscar algum dado, adicionar usuário
  
- 2. Criar o [método](src/components/ListUsers/ListUsers.js) e dispara-lo através de um handle, ex: onClick, onChange (fazendo o dispatch)
+ 2. Criar o [método](https://github.com/diegojacomel/my-sweet-boilerplate/blob/master/src/components/ListUsers/ListUsers.js) e dispara-lo através de um handle, ex: onClick, onChange (fazendo o dispatch)
     ```react
       addUser = (e) => {
           e.preventDefault()
@@ -30,9 +30,9 @@ Este tutorial visa explicar como ocorre o fluxo do Redux, neste boilerplate.
       }  
     ```     
     
-  3. [Importar](src/components/ListUsers/ListUsers.js) o react-redux connect **import { connect } from 'react-redux'**
+  3. [Importar](https://github.com/diegojacomel/my-sweet-boilerplate/blob/master/src/components/ListUsers/ListUsers.js) o react-redux connect **import { connect } from 'react-redux'**
 
-  4. Mapear o estado do [componente](src/components/ListUsers/ListUsers.js)
+  4. Mapear o estado do [componente](https://github.com/diegojacomel/my-sweet-boilerplate/blob/master/src/components/ListUsers/ListUsers.js)
       ```react
         function mapStateToProps(state) {
           return {
@@ -41,7 +41,7 @@ Este tutorial visa explicar como ocorre o fluxo do Redux, neste boilerplate.
         }      
        ```
       
-  5. Fazer o connect no [componente](src/components/ListUsers/ListUsers.js)
+  5. Fazer o connect no [componente](https://github.com/diegojacomel/my-sweet-boilerplate/blob/master/src/components/ListUsers/ListUsers.js)
        ```react
         export default connect(mapStateToProps)(ListUsers)
        ```
@@ -65,7 +65,7 @@ Este tutorial visa explicar como ocorre o fluxo do Redux, neste boilerplate.
         }
        ```
 
-  8. Criar um [effect](src/redux/effects/users/sagas.js) do saga
+  8. Criar um [effect](https://github.com/diegojacomel/my-sweet-boilerplate/blob/master/src/redux/effects/users/sagas.js) do saga
       ```react
           function* addUser(action) {
               try {
@@ -89,7 +89,7 @@ Este tutorial visa explicar como ocorre o fluxo do Redux, neste boilerplate.
 
       ```
   
-  9. Fazer o loop do objeto retornado através de um método no [componente](src/components/ListUsers/ListUsers.js) (os dados serão retornados nas props do componente)
+  9. Fazer o loop do objeto retornado através de um método no [componente](https://github.com/diegojacomel/my-sweet-boilerplate/blob/master/src/components/ListUsers/ListUsers.js) (os dados serão retornados nas props do componente)
       ```react
       renderUsers = () => {
             const { users } = this.props; // mesma coisa que const user = this.props.user, pega os dados do redux nas props com o método                                           // mapStateToProps
